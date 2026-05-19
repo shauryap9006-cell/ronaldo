@@ -1,19 +1,21 @@
 import type { Perspective } from './types';
 
+const prefix = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 // 12 CR7 images across all career eras — matches the original repo's image count
 export const images = [
-  '/images/sporting/Cristiano_Ronaldo_at_Sporting_Lisbon.jpg',
-  '/images/ronaldoyoungmanunited/numCr7_numgoats_numcristiano_numfootball_nummanchesterunited.jpg',
-  '/images/ronaldoyoungmanunited/105130972550267220.jpg',
-  '/images/realmadrid/Real_Madrid.jpg',
-  '/images/realmadrid/13088655160826974.jpg',
-  '/images/realmadrid/15270086239000138.jpg',
-  '/images/realmadrid/662169951489613469.jpg',
-  '/images/juventus/Cristiano_Ronaldo_Juve_Wallpaper.jpg',
-  '/images/juventus/Juventus_C_F_.jpg',
-  '/images/alnassar/numronaldo_numalnassr.jpg',
-  '/images/alnassar/230246599695742689.jpg',
-  '/images/gallery/gallery-028.jpg',
+  `${prefix}/images/sporting/Cristiano_Ronaldo_at_Sporting_Lisbon.jpg`,
+  `${prefix}/images/ronaldoyoungmanunited/numCr7_numgoats_numcristiano_numfootball_nummanchesterunited.jpg`,
+  `${prefix}/images/ronaldoyoungmanunited/105130972550267220.jpg`,
+  `${prefix}/images/realmadrid/Real_Madrid.jpg`,
+  `${prefix}/images/realmadrid/13088655160826974.jpg`,
+  `${prefix}/images/realmadrid/15270086239000138.jpg`,
+  `${prefix}/images/realmadrid/662169951489613469.jpg`,
+  `${prefix}/images/juventus/Cristiano_Ronaldo_Juve_Wallpaper.jpg`,
+  `${prefix}/images/juventus/Juventus_C_F_.jpg`,
+  `${prefix}/images/alnassar/numronaldo_numalnassr.jpg`,
+  `${prefix}/images/alnassar/230246599695742689.jpg`,
+  `${prefix}/images/gallery/gallery-028.jpg`,
 ];
 
 // Cinematic perspective text overlays — shown as the cylinder rotates

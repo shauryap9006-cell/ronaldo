@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
+const isGithubActions = process.env.GITHUB_ACTIONS === "true";
+
 const nextConfig = {
   output: "export",
+  basePath: isGithubActions ? "/ronaldo" : "",
   images: {
     unoptimized: true,
     formats: ["image/avif", "image/webp"],
