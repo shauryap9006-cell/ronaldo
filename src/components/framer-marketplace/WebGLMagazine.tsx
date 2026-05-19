@@ -194,19 +194,19 @@ interface WebGLMagazineProps {
 }
 
 const DEFAULT_IMAGES = [
-  "/images/ronaldo/era-sporting/cr7-sporting-2001-debut.jpg",
-  "/images/ronaldo/era-manutd-1/cr7-mu-2003-first-game.jpg",
-  "/images/ronaldo/era-manutd-1/cr7-mu-2008-ucl-trophy.jpg",
-  "/images/ronaldo/era-realmadrid/cr7-rm-2009-unveil.jpg",
-  "/images/ronaldo/era-realmadrid/cr7-rm-2011-record.jpg",
-  "/images/ronaldo/era-realmadrid/cr7-rm-2014-ucl-decima.jpg",
-  "/images/ronaldo/era-realmadrid/cr7-rm-2016-ucl-cardiff.jpg",
-  "/images/ronaldo/era-realmadrid/cr7-rm-2018-ucl-kyiv.jpg",
-  "/images/ronaldo/era-juventus/cr7-juve-black-kit.jpg",
-  "/images/ronaldo/era-portugal/cr7-pt-youthful.jpg",
-  "/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg",
-  "/images/ronaldo/era-portugal/cr7-pt-captain-armband.jpg",
-  "/images/magazine-covers/mag-cover-06.jpg",
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-sporting/cr7-sporting-2001-debut.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-manutd-1/cr7-mu-2003-first-game.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-manutd-1/cr7-mu-2008-ucl-trophy.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2009-unveil.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2011-record.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2014-ucl-decima.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2016-ucl-cardiff.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2018-ucl-kyiv.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-juventus/cr7-juve-black-kit.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-youthful.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-captain-armband.jpg`,
+  `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/magazine-covers/mag-cover-06.jpg`,
 ];
 
 export default function WebGLMagazine({

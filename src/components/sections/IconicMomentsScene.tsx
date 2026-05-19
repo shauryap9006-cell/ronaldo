@@ -109,7 +109,7 @@ function GridPlaneLight({
 }
 
 function HelmetModelInstance({ sphereAngleRef }: { sphereAngleRef: React.MutableRefObject<number> }) {
-  const helmet = useGLTF("/models/helmet.glb");
+  const helmet = useGLTF(`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/models/helmet.glb`);
   const scene = useMemo(() => helmet.scene.clone(true), [helmet.scene]);
   const modelRef = useRef<THREE.Group>(null);
   const baseRotation = useMemo(() => ({ x: Math.PI / 8, y: Math.PI / 2 }), []);
@@ -151,7 +151,7 @@ function HelmetModelInstance({ sphereAngleRef }: { sphereAngleRef: React.Mutable
 }
 
 function RubensModelInstance({ sphereAngleRef }: { sphereAngleRef: React.MutableRefObject<number> }) {
-  const helmet = useGLTF("/models/rubens.glb");
+  const helmet = useGLTF(`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/models/rubens.glb`);
   const scene = useMemo(() => helmet.scene.clone(true), [helmet.scene]);
   const modelRef = useRef<THREE.Group>(null);
   const baseRotation = useMemo(() => ({ x: Math.PI / 8, y: Math.PI / 2 }), []);
@@ -251,30 +251,30 @@ function ImageSphere({
 
   const imageUrls = useMemo(
     () => [
-      "/images/ronaldo/era-sporting/cr7-sporting-2001-debut.jpg",
-      "/images/ronaldo/era-sporting/cr7-sporting-2002-action.jpg",
-      "/images/ronaldo/era-sporting/cr7-sporting-2003-last.jpg",
-      "/images/ronaldo/era-manutd-1/cr7-mu-2003-first-game.jpg",
-      "/images/ronaldo/era-manutd-1/cr7-mu-2007-goal.jpg",
-      "/images/ronaldo/era-manutd-1/cr7-mu-2008-ballon.jpg",
-      "/images/ronaldo/era-manutd-1/cr7-mu-2008-ucl-trophy.jpg",
-      "/images/ronaldo/era-manutd-2/cr7-mu2-2021-return.jpg",
-      "/images/ronaldo/era-manutd-2/cr7-mu2-goal.jpg",
-      "/images/ronaldo/era-realmadrid/cr7-rm-2009-unveil.jpg",
-      "/images/ronaldo/era-realmadrid/cr7-rm-2011-record.jpg",
-      "/images/ronaldo/era-realmadrid/cr7-rm-2014-ucl-decima.jpg",
-      "/images/ronaldo/era-realmadrid/cr7-rm-2016-ucl-cardiff.jpg",
-      "/images/ronaldo/era-realmadrid/cr7-rm-2018-ucl-kyiv.jpg",
-      "/images/ronaldo/era-realmadrid/cr7-rm-white-kit-portrait.jpg",
-      "/images/ronaldo/era-juventus/cr7-juve-2018-unveil.jpg",
-      "/images/ronaldo/era-juventus/cr7-juve-2020-action.jpg",
-      "/images/ronaldo/era-juventus/cr7-juve-black-kit.jpg",
-      "/images/ronaldo/era-alnassr/cr7-an-2023-unveil.jpg",
-      "/images/ronaldo/era-alnassr/cr7-an-yellow-kit.jpg",
-      "/images/ronaldo/era-alnassr/cr7-an-goal.jpg",
-      "/images/ronaldo/era-portugal/cr7-pt-youthful.jpg",
-      "/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg",
-      "/images/ronaldo/era-portugal/cr7-pt-world-record-goal.jpg",
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-sporting/cr7-sporting-2001-debut.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-sporting/cr7-sporting-2002-action.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-sporting/cr7-sporting-2003-last.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-manutd-1/cr7-mu-2003-first-game.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-manutd-1/cr7-mu-2007-goal.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-manutd-1/cr7-mu-2008-ballon.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-manutd-1/cr7-mu-2008-ucl-trophy.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-manutd-2/cr7-mu2-2021-return.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-manutd-2/cr7-mu2-goal.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2009-unveil.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2011-record.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2014-ucl-decima.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2016-ucl-cardiff.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2018-ucl-kyiv.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-white-kit-portrait.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-juventus/cr7-juve-2018-unveil.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-juventus/cr7-juve-2020-action.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-juventus/cr7-juve-black-kit.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-alnassr/cr7-an-2023-unveil.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-alnassr/cr7-an-yellow-kit.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-alnassr/cr7-an-goal.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-youthful.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg`,
+      `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-world-record-goal.jpg`,
     ],
     [],
   );
@@ -282,32 +282,33 @@ function ImageSphere({
   const textures = useTexture(imageUrls);
 
   const projectNames = useMemo(() => {
-    const fileToName: Record<string, string> = {
-      "/images/ronaldo/era-sporting/cr7-sporting-2001-debut.jpg": "Sporting CP Debut (2001)",
-      "/images/ronaldo/era-sporting/cr7-sporting-2002-action.jpg": "Sporting CP Action (2002)",
-      "/images/ronaldo/era-sporting/cr7-sporting-2003-last.jpg": "Last Sporting CP Match (2003)",
-      "/images/ronaldo/era-manutd-1/cr7-mu-2003-first-game.jpg": "Man United Debut (2003)",
-      "/images/ronaldo/era-manutd-1/cr7-mu-2007-goal.jpg": "Premier League Dominance (2007)",
-      "/images/ronaldo/era-manutd-1/cr7-mu-2008-ballon.jpg": "First Ballon d'Or (2008)",
-      "/images/ronaldo/era-manutd-1/cr7-mu-2008-ucl-trophy.jpg": "Champions League Title (2008)",
-      "/images/ronaldo/era-manutd-2/cr7-mu2-2021-return.jpg": "Old Trafford Return (2021)",
-      "/images/ronaldo/era-manutd-2/cr7-mu2-goal.jpg": "Epic United Goal (2022)",
-      "/images/ronaldo/era-realmadrid/cr7-rm-2009-unveil.jpg": "Real Madrid Unveiling (2009)",
-      "/images/ronaldo/era-realmadrid/cr7-rm-2011-record.jpg": "Record-Breaking Pace (2011)",
-      "/images/ronaldo/era-realmadrid/cr7-rm-2014-ucl-decima.jpg": "La Décima Champion (2014)",
-      "/images/ronaldo/era-realmadrid/cr7-rm-2016-ucl-cardiff.jpg": "UCL Cardiff Triumph (2016)",
-      "/images/ronaldo/era-realmadrid/cr7-rm-2018-ucl-kyiv.jpg": "UCL Champions Three-Peat (2018)",
-      "/images/ronaldo/era-realmadrid/cr7-rm-white-kit-portrait.jpg": "Real Madrid Legend",
-      "/images/ronaldo/era-juventus/cr7-juve-2018-unveil.jpg": "Juventus Arrival (2018)",
-      "/images/ronaldo/era-juventus/cr7-juve-2020-action.jpg": "Serie A Striker (2020)",
-      "/images/ronaldo/era-juventus/cr7-juve-black-kit.jpg": "Juventus Scudetto (2019)",
-      "/images/ronaldo/era-alnassr/cr7-an-2023-unveil.jpg": "Al Nassr Arrival (2023)",
-      "/images/ronaldo/era-alnassr/cr7-an-yellow-kit.jpg": "Saudi Pro League Action (2023)",
-      "/images/ronaldo/era-alnassr/cr7-an-goal.jpg": "Ongoing Greatness (2024)",
-      "/images/ronaldo/era-portugal/cr7-pt-youthful.jpg": "Early Portugal Days (2004)",
-      "/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg": "Euro 2016 Champion",
-      "/images/ronaldo/era-portugal/cr7-pt-world-record-goal.jpg": "International Goal King (130+)",
-    };
+    const bp = process.env.NEXT_PUBLIC_BASE_PATH || "";
+    const fileToName: Record<string, string> = Object.fromEntries([
+      [`${bp}/images/ronaldo/era-sporting/cr7-sporting-2001-debut.jpg`, "Sporting CP Debut (2001)"],
+      [`${bp}/images/ronaldo/era-sporting/cr7-sporting-2002-action.jpg`, "Sporting CP Action (2002)"],
+      [`${bp}/images/ronaldo/era-sporting/cr7-sporting-2003-last.jpg`, "Last Sporting CP Match (2003)"],
+      [`${bp}/images/ronaldo/era-manutd-1/cr7-mu-2003-first-game.jpg`, "Man United Debut (2003)"],
+      [`${bp}/images/ronaldo/era-manutd-1/cr7-mu-2007-goal.jpg`, "Premier League Dominance (2007)"],
+      [`${bp}/images/ronaldo/era-manutd-1/cr7-mu-2008-ballon.jpg`, "First Ballon d'Or (2008)"],
+      [`${bp}/images/ronaldo/era-manutd-1/cr7-mu-2008-ucl-trophy.jpg`, "Champions League Title (2008)"],
+      [`${bp}/images/ronaldo/era-manutd-2/cr7-mu2-2021-return.jpg`, "Old Trafford Return (2021)"],
+      [`${bp}/images/ronaldo/era-manutd-2/cr7-mu2-goal.jpg`, "Epic United Goal (2022)"],
+      [`${bp}/images/ronaldo/era-realmadrid/cr7-rm-2009-unveil.jpg`, "Real Madrid Unveiling (2009)"],
+      [`${bp}/images/ronaldo/era-realmadrid/cr7-rm-2011-record.jpg`, "Record-Breaking Pace (2011)"],
+      [`${bp}/images/ronaldo/era-realmadrid/cr7-rm-2014-ucl-decima.jpg`, "La Decima Champion (2014)"],
+      [`${bp}/images/ronaldo/era-realmadrid/cr7-rm-2016-ucl-cardiff.jpg`, "UCL Cardiff Triumph (2016)"],
+      [`${bp}/images/ronaldo/era-realmadrid/cr7-rm-2018-ucl-kyiv.jpg`, "UCL Champions Three-Peat (2018)"],
+      [`${bp}/images/ronaldo/era-realmadrid/cr7-rm-white-kit-portrait.jpg`, "Real Madrid Legend"],
+      [`${bp}/images/ronaldo/era-juventus/cr7-juve-2018-unveil.jpg`, "Juventus Arrival (2018)"],
+      [`${bp}/images/ronaldo/era-juventus/cr7-juve-2020-action.jpg`, "Serie A Striker (2020)"],
+      [`${bp}/images/ronaldo/era-juventus/cr7-juve-black-kit.jpg`, "Juventus Scudetto (2019)"],
+      [`${bp}/images/ronaldo/era-alnassr/cr7-an-2023-unveil.jpg`, "Al Nassr Arrival (2023)"],
+      [`${bp}/images/ronaldo/era-alnassr/cr7-an-yellow-kit.jpg`, "Saudi Pro League Action (2023)"],
+      [`${bp}/images/ronaldo/era-alnassr/cr7-an-goal.jpg`, "Ongoing Greatness (2024)"],
+      [`${bp}/images/ronaldo/era-portugal/cr7-pt-youthful.jpg`, "Early Portugal Days (2004)"],
+      [`${bp}/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg`, "Euro 2016 Champion"],
+      [`${bp}/images/ronaldo/era-portugal/cr7-pt-world-record-goal.jpg`, "International Goal King (130+)"],
+    ]);
     return imageUrls.map((url) => fileToName[url] ?? url);
   }, [imageUrls]);
 
@@ -790,5 +791,5 @@ export function IconicMomentsScene() {
   );
 }
 
-useGLTF.preload("/models/helmet.glb");
-useGLTF.preload("/models/rubens.glb");
+useGLTF.preload(`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/models/helmet.glb`);
+useGLTF.preload(`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/models/rubens.glb`);

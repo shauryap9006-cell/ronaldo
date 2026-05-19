@@ -41,7 +41,7 @@ const captions = [
 
 export const galleryItems: GalleryItem[] = Array.from({ length: 30 }, (_, index) => ({
   id: index + 1,
-  src: `/images/gallery/gallery-${String(index + 1).padStart(3, "0")}.jpg`,
+  src: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/gallery/gallery-${String(index + 1).padStart(3, "0")}.jpg`,
   caption: captions[index],
   category: index < 10 ? "Goals" : index < 18 ? "Trophies" : index < 24 ? "Portraits" : "Portugal",
   alt: `Cristiano Ronaldo gallery image ${index + 1}`

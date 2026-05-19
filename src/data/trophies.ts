@@ -19,19 +19,19 @@ export interface Trophy {
 }
 
 const img = {
-  pl: "/images/trophies/premier-league/pl-trophy-generic.jpg",
-  leagueCup: "/images/trophies/premier-league/pl-trophy-generic.jpg",
-  faCup: "/images/trophies/fa-cup/facup-trophy-generic.jpg",
-  ucl: "/images/trophies/champions-league/ucl-trophy-generic.jpg",
-  ballon: "/images/trophies/ballon-dor/ballon-dor-alt.jpg",
-  ballonAlt: "/images/trophies/ballon-dor/ballon-dor-alt.jpg",
-  copa: "/images/trophies/copa-del-rey/copa-del-rey.jpg",
-  liga: "/images/trophies/la-liga/la-liga.jpg",
-  serieA: "/images/trophies/serie-a/serie-a-generic.jpg",
-  clubWorldCup: "/images/trophies/champions-league/ucl-trophy-generic.jpg",
-  super: "/images/trophies/community-shield/community shield.jpg",
-  euro: "/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg",
-  nations: "/images/ronaldo/era-portugal/cr7-pt-world-record-goal.jpg"
+  pl: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/premier-league/pl-trophy-generic.jpg`,
+  leagueCup: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/premier-league/pl-trophy-generic.jpg`,
+  faCup: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/fa-cup/facup-trophy-generic.jpg`,
+  ucl: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/champions-league/ucl-trophy-generic.jpg`,
+  ballon: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/ballon-dor/ballon-dor-alt.jpg`,
+  ballonAlt: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/ballon-dor/ballon-dor-alt.jpg`,
+  copa: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/copa-del-rey/copa-del-rey.jpg`,
+  liga: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/la-liga/la-liga.jpg`,
+  serieA: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/serie-a/serie-a-generic.jpg`,
+  clubWorldCup: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/champions-league/ucl-trophy-generic.jpg`,
+  super: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/community-shield/community shield.jpg`,
+  euro: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg`,
+  nations: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-world-record-goal.jpg`
 };
 
 export const trophies: Trophy[] = [
