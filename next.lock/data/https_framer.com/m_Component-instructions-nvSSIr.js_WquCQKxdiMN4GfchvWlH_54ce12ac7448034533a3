@@ -1,0 +1,8 @@
+/*
+ * Component_instructions
+ *
+ * Learn More: https://www.framer.com/asset-urls
+ */
+
+export * from "https://framerusercontent.com/modules/gaMHfiDovF1i5LJhcXmY/WquCQKxdiMN4GfchvWlH/Component_instructions.js"
+export { default } from "https://framerusercontent.com/modules/gaMHfiDovF1i5LJhcXmY/WquCQKxdiMN4GfchvWlH/Component_instructions.js"

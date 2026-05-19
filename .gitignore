@@ -1,0 +1,19 @@
+.next
+node_modules
+out
+dist
+.vercel
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.zip
+*.tsbuildinfo
+New folder/
+cr7-experience.prd
+scratch.py
+fix-imports.js
+stats.ts
+MEMORY.md
+memory/

@@ -1,0 +1,455 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ═══════════════════════════════════════════════════════════
+   CR7 EXPERIENCE — CINEMATIC DESIGN SYSTEM
+   Built from zero. Premium. Minimal. Cinematic.
+   ═══════════════════════════════════════════════════════════ */
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  /* ── Global Palette ── */
+  --color-black: #050505;
+  --color-white: #FAFAFA;
+  --color-grey-100: #F5F5F5;
+  --color-grey-200: #E8E8E8;
+  --color-grey-400: #999999;
+  --color-grey-600: #666666;
+  --color-grey-800: #333333;
+  --color-grey-900: #1A1A1A;
+
+  /* ── Brand Accents ── */
+  --color-cr7-red: #D62828;
+  --color-cr7-gold: #C9A84C;
+  --color-cr7-gold-light: #E8D5A0;
+
+  /* ── Era Palettes ── */
+  --color-sporting-green: #006633;
+  --color-sporting-gold: #E8C547;
+
+  --color-manutd-red: #C70000;
+  --color-manutd-dark: #8B0000;
+  --color-manutd-blush: #FFE4E4;
+
+  --color-rm-white: #F8F8F8;
+  --color-rm-gold: #D4AF37;
+  --color-rm-black: #0A0A0A;
+
+  --color-juve-black: #111111;
+  --color-juve-white: #FFFFFF;
+
+  --color-alnassr-gold: #F5B800;
+  --color-alnassr-dark: #1A1200;
+
+  --color-portugal-green: #006600;
+  --color-portugal-red: #CC0000;
+  --color-portugal-gold: #FFCC00;
+
+  /* ── Motion ── */
+  --ease-cinematic: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 0.4s;
+  --duration-medium: 0.8s;
+  --duration-slow: 1.4s;
+  --stagger: 0.08s;
+
+  /* ── Typography Scale ── */
+  --text-hero: clamp(4rem, 15vw, 16rem);
+  --text-chapter: clamp(3rem, 8vw, 8rem);
+  --text-heading: clamp(2rem, 5vw, 4.5rem);
+  --text-subheading: clamp(1.25rem, 2.5vw, 2rem);
+  --text-body: clamp(0.95rem, 1.1vw, 1.125rem);
+  --text-caption: clamp(0.7rem, 0.8vw, 0.8rem);
+  --text-micro: 0.6875rem;
+
+  /* ── Spacing ── */
+  --section-pad-x: clamp(1.5rem, 5vw, 5rem);
+  --section-pad-y: clamp(4rem, 10vh, 8rem);
+  --max-width: 1440px;
+}
+
+/* ── Reset & Base ─────────────────────────────────────────── */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--color-black);
+  color: var(--color-white);
+  font-family: var(--font-dm), var(--font-inter), system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ── Typography Classes ───────────────────────────────────── */
+
+/* Bebas Neue — impact display numbers, hero text, era titles */
+.font-display {
+  font-family: var(--font-bebas), Impact, sans-serif;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+}
+
+/* Cormorant Garamond — elegant editorial serif, quotes, section intros */
+.font-serif {
+  font-family: var(--font-cormorant), Georgia, 'Times New Roman', serif;
+  line-height: 1.2;
+  font-feature-settings: 'kern' 1, 'liga' 1;
+}
+
+/* DM Sans — clean readable body and UI labels */
+.font-ui {
+  font-family: var(--font-dm), system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+/* Inter — data, micro labels, tracking text */
+.font-body {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+/* ── Chapter Number Styling ───────────────────────────────── */
+
+.chapter-number {
+  font-family: var(--font-bebas), Impact, sans-serif;
+  font-size: clamp(8rem, 25vw, 20rem);
+  line-height: 0.8;
+  color: rgba(255, 255, 255, 0.03);
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ── Grain Texture Overlay ────────────────────────────────── */
+
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.05'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  pointer-events: none;
+  z-index: 1;
+  /* mix-blend-mode: overlay; Removed for massive scroll performance boost */
+  opacity: 0.8;
+}
+
+/* ── Selection ────────────────────────────────────────────── */
+
+::selection {
+  background: rgba(201, 168, 76, 0.35);
+  color: #ffffff;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-grey-800);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cr7-gold);
+}
+
+/* ── Utility Classes ──────────────────────────────────────── */
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.section-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--section-pad-x);
+}
+
+.gold-rule {
+  width: 60px;
+  height: 1px;
+  background: var(--color-cr7-gold);
+}
+
+.gold-rule-wide {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-cr7-gold), transparent);
+}
+
+/* ── Reduced Motion ───────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Performance: Content Visibility ─────────────────────
+   Browser skips rendering offscreen sections completely.
+   Massive paint/layout savings for long pages.
+   ─────────────────────────────────────────────────────── */
+
+
+
+/* ── GPU Compositing Hints ────────────────────────────── */
+
+/* Fixed/sticky elements get their own compositor layer */
+.fixed, [style*="position: fixed"] {
+  /* will-change: transform; Removed to prevent layer explosion */
+}
+
+/* Prevent paint invalidation from spreading across the page */
+main {
+  isolation: isolate;
+}
+
+/* Heavy image containers — promote to own layer on hover only */
+.group:hover > .object-cover {
+  will-change: transform;
+}
+
+/* ── Smooth Scrolling Performance ─────────────────────── */
+
+html {
+  /* Use momentum-based scrolling on iOS */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Prevent subpixel rendering jitter on transforms */
+.will-change-transform {
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+
+/* --- Iconic Moments 3D Scene (original Codrops style) ----------------------- */
+
+.sceneRoot {
+  position: relative;  /* back in flow so ScrollTrigger measures correctly */
+  width: 100%;
+  height: 100vh;       /* explicit viewport height, not inherited */
+  background-color: #000000;
+  cursor: none;
+  touch-action: none;
+  overflow: hidden;    /* clip canvas to the pinned container bounds */
+}
+
+.sceneRoot--light {
+  background: #000000;
+}
+
+.sceneRoot::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/tube/img1.jpg');
+  background-size: cover;
+  background-position: center;
+  /* filter: blur(50px); Removed for performance */
+  transform: scale(1.1);
+  z-index: -10;
+}
+
+/* Background blur cross-fade for Rubens / hover mode */
+.background-image-blur {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-size: cover;
+  background-position: center;
+  /* filter: blur(50px); Removed for performance */
+  pointer-events: none;
+  transform: scale(1.1);
+}
+
+.background-image-previous {
+  z-index: -2;
+  opacity: 1;
+  animation: iconicFadeOut 2s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+.background-image-current {
+  z-index: -1;
+  opacity: 0;
+  animation: iconicFadeIn 2s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+@keyframes iconicFadeIn  { from { opacity: 0; } to { opacity: 1; } }
+@keyframes iconicFadeOut { from { opacity: 1; } to { opacity: 0; } }
+
+/* Contain the canvas tightly inside without clipping the pin */
+.sceneRoot canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* UI overlays stay on top */
+.whiteEdgeGradient,
+.bottomNav,
+.projectTooltip,
+.customCursor {
+  position: absolute;
+  z-index: 10;
+}
+
+
+.whiteEdgeGradient {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.sceneRoot--light .whiteEdgeGradient {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0) 55%,
+    rgba(5, 5, 5, 1) 100%
+  );
+}
+
+.projectTooltip {
+  position: absolute;
+  z-index: 10;
+  pointer-events: none;
+  left: 0;
+  top: 0;
+  padding: 10px 14px;
+  border-radius: 9999px;
+  background: rgba(5, 5, 5, 0.9);
+  color: #FAFAFA;
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  font-family: var(--font-inter), sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  line-height: 1;
+  white-space: nowrap;
+  user-select: none;
+  /* backdrop-filter: blur(8px); Removed for perf */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.sceneRoot--light .projectTooltip {
+  background: rgba(5, 5, 5, 0.9);
+  color: #FAFAFA;
+  border: 1px solid rgba(201, 168, 76, 0.5);
+}
+
+.customCursor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.9);
+  mix-blend-mode: difference;
+  pointer-events: none;
+  z-index: 30;
+  opacity: 0;
+  transition: opacity 150ms linear;
+  will-change: transform;
+}
+
+.bottomNav {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  z-index: 50;
+  display: flex;
+  gap: 12px;
+}
+
+.bottomNav button {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  padding: 10px 16px;
+  border-radius: 9999px;
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  color: rgba(255, 255, 255, 0.6);
+  background: rgba(5, 5, 5, 0.65);
+  /* backdrop-filter: blur(8px); Removed for perf */
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bottomNav button:hover {
+  color: #FAFAFA;
+  border-color: rgba(201, 168, 76, 0.5);
+  background: rgba(5, 5, 5, 0.85);
+  transform: translateY(-2px);
+}
+
+.bottomNav button.isActive {
+  color: #FAFAFA;
+  border-color: #C9A84C;
+  background: rgba(201, 168, 76, 0.15);
+  box-shadow: 0 0 20px rgba(201, 168, 76, 0.15);
+}
+
+
+.flow-art-container {
+  backface-visibility: hidden;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+[data-flow-section] {
+  position: relative;
+}
+
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
