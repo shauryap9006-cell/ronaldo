@@ -69,7 +69,7 @@ export const flipbookPages: FlipbookPage[] = [
     title: "Five Ballons",
     kicker: "Individual",
     body: "Recognition followed the numbers, but the mythology came from the relentlessness behind them.",
-    image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/ballon-dor/ballon-dor-generic.jpg`,
+    image: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/ballon-dor/ballon-dor-alt.jpg`,
     accent: "#F2CB4D"
   },
   {

@@ -4,12 +4,12 @@ import { motion, useScroll, useTransform, useSpring, useMotionValue } from "fram
 import { useRef, useEffect } from "react";
 
 const MOMENTS = [
-  { year: "2002", title: "PROFESSIONAL DEBUT", club: "Sporting CP", img: "/images/ronaldo/era-sporting/cr7-sporting-2001-debut.jpg" },
-  { year: "2003", title: "ARRIVING AT UNITED", club: "Manchester United", img: "/images/ronaldo/era-manutd-1/cr7-mu-2003-first-game.jpg" },
-  { year: "2004", title: "FIRST INTERNATIONAL GOAL", club: "Portugal", img: "/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg" },
-  { year: "2008", title: "FIRST BALLON D'OR", club: "Manchester United", img: "/images/ronaldo/era-manutd-1/cr7-mu-2008-ballon.jpg" },
-  { year: "2009", title: "WORLD RECORD TRANSFER", club: "Real Madrid", img: "/images/ronaldo/era-realmadrid/cr7-rm-2009-unveil.jpg" },
-  { year: "2014", title: "LA DECIMA", club: "Real Madrid", img: "/images/ronaldo/era-realmadrid/cr7-rm-2014-ucl-decima.jpg" },
+  { year: "2002", title: "PROFESSIONAL DEBUT", club: "Sporting CP", img: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-sporting/cr7-sporting-2001-debut.jpg` },
+  { year: "2003", title: "ARRIVING AT UNITED", club: "Manchester United", img: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-manutd-1/cr7-mu-2003-first-game.jpg` },
+  { year: "2004", title: "FIRST INTERNATIONAL GOAL", club: "Portugal", img: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg` },
+  { year: "2008", title: "FIRST BALLON D'OR", club: "Manchester United", img: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-manutd-1/cr7-mu-2008-ballon.jpg` },
+  { year: "2009", title: "WORLD RECORD TRANSFER", club: "Real Madrid", img: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2009-unveil.jpg` },
+  { year: "2014", title: "LA DECIMA", club: "Real Madrid", img: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-realmadrid/cr7-rm-2014-ucl-decima.jpg` },
 ];
 
 export default function DraggableMoments() {

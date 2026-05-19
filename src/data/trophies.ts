@@ -29,7 +29,7 @@ const img = {
   liga: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/la-liga/la-liga.jpg`,
   serieA: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/serie-a/serie-a-generic.jpg`,
   clubWorldCup: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/champions-league/ucl-trophy-generic.jpg`,
-  super: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/community-shield/community shield.jpg`,
+  super: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/trophies/community-shield/community_shield.jpg`,
   euro: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-euros2016-trophy.jpg`,
   nations: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ronaldo/era-portugal/cr7-pt-world-record-goal.jpg`
 };
